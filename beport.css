@@ -1,0 +1,217 @@
+*{
+    scroll-snap-type: none;
+    width: 100%;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+}
+body {
+    text-decoration: none;
+    font-family: Arial;
+    background: linear-gradient(to left, rgb(181, 161, 161), rgb(207, 201, 210));
+    background-image: url(image/backim.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
+    .menu-icon {
+      font-size: 30px;
+      cursor: pointer;
+      display: block;
+    }
+    .menu {
+      display: none;
+      background: #d4b868;
+      padding: 10px;
+    }
+
+    .menu a {
+      display: block;
+      color: rgb(114, 21, 21);
+      text-decoration: none;
+      padding: 8px;
+    }
+
+    .menu a:hover {
+      background: #386b3d;
+    }
+    #header{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 10px;
+    text-decoration: none;
+    position: fixed;
+    }
+    #header nav{
+      color: white;
+     display: flex;
+     justify-content: center;
+     width: 600px;
+     gap: 50px;
+     padding: 5px;
+     align-content: center;
+     text-decoration: none;
+    }
+    #header a{
+        color: rgb(249, 243, 243);
+        text-decoration: none;
+        justify-content: space-between;
+    }
+   .logo {
+    width: 60px;
+    height: 60px;
+    background: #2e4640;
+    color: white;
+    border-radius: 50%;
+  
+    display: flex;
+    align-items: center;
+   justify-content: center;
+ 
+   font-weight: bold;
+   font-size: 10px;
+}
+ .section1 {
+      text-align: center;
+    }
+    .section1 img{
+      width: 150px;
+      border-radius: 50%;
+    
+    }
+    .section1 strong{
+      color: #6c63ff;
+    }
+    #about{
+      margin: 0px;
+      padding: 0px;
+      text-spacing-trim: space-first;
+      background-color: #03254b;
+      color: #b3bdb4;
+    }
+    #about h2{
+        text-align: center;
+    }
+    #personal{
+      text-align: center;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .CV a{
+      background-color: green;
+      text-decoration: none;
+      color: rgb(1, 1, 1);
+    }
+    .item {
+      padding: 1px;
+    }
+    #personal strong{
+      color: #6c63ff;
+    }
+    #skill p{
+      color: white;
+      text-align: center;
+      padding-bottom: 1px;
+    }
+    .myskill{
+      color: rgb(246, 243, 243);
+      display: flex;
+      flex-direction: row;
+      gap: 5px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 20px;
+         
+    }
+    #box{
+      background-color: #093c71;
+    }
+    #project{
+      background-color: #093c71;
+    }
+    #project p{
+         text-align: center;
+         color: rgb(224, 209, 209);
+    }
+    #project a{
+        color: rgb(193, 193, 185);
+        text-decoration: none;
+    }
+    .proj{
+       display: flex;        
+       gap: 20px;
+       padding: 20px;
+    }
+    .proj h3{
+      text-align: center;
+      color: #b4b4b1;
+    }
+    .portfolio, .event{
+      flex: 1;
+      background-color: #03254b;              
+      padding: 20px;
+      border-radius: 10px;
+    }
+    #contact p{
+      text-align: center;
+      color: white;
+    }
+  .contact-section {
+     display: flex;        
+     gap: 20px;
+     padding: 20px;
+     color: aliceblue;
+  }
+.form, .getin {
+  flex: 1;              
+  background: #0a4069;
+  padding: 20px;
+  border-radius: 10px;
+}
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.cert{
+   text-align: center;
+   margin: 5px;
+   padding: 20px;
+}
+.cert a{
+    text-align: center;
+    color: #0d0d0d;
+    background-color: rgb(255, 251, 251);
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+.footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer .social {
+  margin-top: 10px;
+}
+
+.footer a {
+  color: #f9f9f9;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
